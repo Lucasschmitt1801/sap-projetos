@@ -1,25 +1,24 @@
-# Getting Started
+# SAP BTP Bookshop - CAP & Fiori Elements
 
-Welcome to your new project.
+Este projeto é uma aplicação Full Stack desenvolvida utilizando o **SAP Cloud Application Programming Model (CAP)** com **Node.js**.
 
-It contains these folders and files, following our recommended project layout:
+O objetivo foi explorar as capacidades do framework para criação de serviços OData V4 e interfaces Fiori Elements via anotações (Metadata Driven UI).
 
-File or Folder | Purpose
----------|----------
-`app/` | content for UI frontends goes here
-`db/` | your domain models and data go here
-`srv/` | your service models and code go here
-`package.json` | project metadata and configuration
-`readme.md` | this getting started guide
+## 🚀 Tecnologias e Conceitos Aplicados
 
+* **Backend:** Node.js & SAP CAP
+* **Database:** SQLite (Persistência local)
+* **Frontend:** SAP Fiori Elements (List Report & Object Page)
+* **UI/UX:**
+    * Anotações CDS para definição de layout (LineItem, HeaderInfo).
+    * **Side Effects** para atualização automática de interface.
+* **Lógica de Negócio:**
+    * Custom Actions (Botão "Comprar").
+    * Interceptadores de Serviço (Handlers `before` e `on`) para validação de estoque.
 
-## Next Steps
+## 🛠 Como rodar localmente
 
-- Open a new terminal and run `cds watch`
-- (in VS Code simply choose _**Terminal** > Run Task > cds watch_)
-- Start adding content, for example, a [db/schema.cds](db/schema.cds).
-
-
-## Learn More
-
-Learn more at https://cap.cloud.sap/docs/get-started/.
+1.  Clone o repositório.
+2.  Instale as dependências: `npm install`.
+3.  Inicie o servidor: `cds watch`.
+4.  Acesse `http://localhost:4004`.
